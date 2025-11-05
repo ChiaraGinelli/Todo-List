@@ -1,0 +1,134 @@
+:root {
+    --background-color:#F3F4F6;
+    --button1:#16A34A;
+    --button2:#2563EB;
+    --button3:#D97706;
+    --button4:#DC2626;
+    --font-color: #666668;
+    --border:#c1c1c2;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+body {
+    background-color: var(--background-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+section {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px 2px #cfcfd1a1;
+    width: 80%;
+    margin: 10px;
+    padding: 10px 20px;
+}
+
+p {
+    color: var(--font-color);
+}
+
+input, textarea, select {
+    width: 100%;
+    border-radius: 15px;
+    border: solid 1px var(--border);
+    padding: 15px;
+    box-sizing: border-box;
+    margin: 0
+}
+
+textarea {
+    height: 120px;
+}
+
+#new-task div {
+    display: flex;
+}
+
+p.right {
+    text-align: right;
+}
+
+button {
+    border-radius: 15px;
+    padding: 10px;
+    border: hidden;
+    margin-left: 5px;
+    font-weight: bold;
+}
+
+#green-button {
+    background-color: var(--button1);
+    color: #fff;
+}
+
+#my-tasks div {
+    display: flex;
+    
+    align-items: center;
+}
+
+#header-my-tasks {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+#my-tasks select {
+    width: 200px;
+    height: 50px;
+}
+
+.bottom-my-tasks {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 5px;
+    margin-right: 5px;
+    flex-wrap: wrap;
+}
+
+.border-radius, article {
+    border-radius: 20px;
+    border: solid 1px var(--border);
+    padding: 5px;
+}
+
+article {
+    margin-bottom: 10px;
+}
+
+h3 {
+    margin-left: 10px;
+    margin-bottom: 0;
+}
+
+.blue-button {
+    background-color: var(--button2);
+    color: #fff;
+}
+
+.yellow-button {
+    background-color: var(--button3);
+    color: #fff;
+}
+
+.red-button {
+    background-color: var(--button4);
+    color: #fff;
+}
+
+@media (min-width: 1000px) {
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+section {
+    flex-basis: 700px;
+}
+
+}

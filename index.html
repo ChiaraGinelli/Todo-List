@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Todo List - Gestion simple</h1>
+      <p>Ajoutez, affichez, modifiez et supprimez des tâches.</p>
+    </header>
+    <main>
+      <section id="new-task">
+        <h2>Nouvelle tâche</h2>
+        <form action="">
+            <p>
+              <label for="titre">Titre *</label>
+            </p>
+            <p>
+              <input
+                type="text"
+                name="titre"
+                id="titre"
+                placeholder="Ex: Appeler le client"
+                required
+              />
+            </p>
+            <p>
+              <label for="categorie">Catégorie</label>
+            </p>
+            <select name="categorie" id="categorie">
+              <option value="general" selected>Général</option>
+              <option value="travail">Travail</option>
+              <option value="etudes">Etudes</option>
+              <option value="perso">Perso</option>
+            </select>
+          <p>
+            <label for="description">Description</label>
+          </p>
+          <p>
+            <textarea
+              name="description"
+              id="description"
+              placeholder="Détails, liens, étapes..."
+            ></textarea>
+          </p>
+
+          <p class="right">
+            <button>Réinitialiser</button>
+            <button id="green-button">Ajouter</button>
+          </p>
+        </form>
+      </section>
+      <section id="my-tasks">
+        <div id="header-my-tasks">
+          <h2>Mes tâches</h2>
+          <select name="tri" id="tri">
+            <option value="all" selected>Toutes catégories</option>
+            <option value="etudes">Etudes</option>
+            <option value="perso">Perso</option>
+            <option value="travail">Travail</option>
+          </select>
+        </div>
+        <article>
+          <h3>Finir exercice html/css</h3>
+          <div class="bottom-my-tasks">
+            <div>
+              <p class="border-radius">Etudes</p>
+              <p>créé le 22/10/2025 11:42:22</p>
+            </div>
+            <div>
+              <button class="blue-button">Afficher</button>
+              <button class="yellow-button">Modifier</button>
+              <button class="red-button">Supprimer</button>
+            </div>
+          </div>
+        </article>
+        <article>
+          <h3>Réserver place de cinéma</h3>
+          <div class="bottom-my-tasks">
+            <div>
+              <p class="border-radius">Perso</p>
+              <p>créé le 22/10/2025 11:41:59</p>
+            </div>
+            <div>
+              <button class="blue-button">Afficher</button>
+              <button class="yellow-button">Modifier</button>
+              <button class="red-button">Supprimer</button>
+            </div>
+          </div>
+        </article>
+        <article>
+          <h3>Corriger bug page d'accueil</h3>
+          <div class="bottom-my-tasks">
+            <div>
+              <p class="border-radius">Travail</p>
+              <p>créé le 22/10/2025 11:41:49</p>
+            </div>
+            <div>
+              <button class="blue-button">Afficher</button>
+              <button class="yellow-button">Modifier</button>
+              <button class="red-button">Supprimer</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

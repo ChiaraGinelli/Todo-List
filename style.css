@@ -120,15 +120,39 @@ h3 {
     color: #fff;
 }
 
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+.row p {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.add-margin {
+    margin-top: 16px;
+}
+
 @media (min-width: 1000px) {
 
-main {
-    display: flex;
-    justify-content: center;
-}
+    main {
+        display: flex;
+        justify-content: center;
+    }
+    
+    section {
+        flex-basis: 700px;
+    }
+    
+    .row {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 10px;
+    }
 
-section {
-    flex-basis: 700px;
-}
+    .row p {
+        flex-basis: 450px;
+
+    }
 
 }

@@ -15,27 +15,29 @@
       <section id="new-task">
         <h2>Nouvelle tâche</h2>
         <form action="">
+          <div class="row">
             <p>
               <label for="titre">Titre *</label>
-            </p>
-            <p>
               <input
                 type="text"
                 name="titre"
                 id="titre"
                 placeholder="Ex: Appeler le client"
-                required
+                required class="add-margin"
               />
             </p>
             <p>
               <label for="categorie">Catégorie</label>
+
+              <select name="categorie" id="categorie" class="add-margin">
+                <option value="general" selected>Général</option>
+                <option value="travail">Travail</option>
+                <option value="etudes">Etudes</option>
+                <option value="perso">Perso</option>
+
+              </select>
             </p>
-            <select name="categorie" id="categorie">
-              <option value="general" selected>Général</option>
-              <option value="travail">Travail</option>
-              <option value="etudes">Etudes</option>
-              <option value="perso">Perso</option>
-            </select>
+          </div>
           <p>
             <label for="description">Description</label>
           </p>
